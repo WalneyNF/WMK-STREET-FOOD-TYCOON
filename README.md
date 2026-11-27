@@ -1,0 +1,27 @@
+# WMK Street Food Tycoon 2D
+
+![Logo](assets/logo.svg)
+
+Simulador gastronômico e empresarial em HTML, CSS e JavaScript, com gráficos Canvas 2D procedurais e sem dependências externas.
+
+## Versão 0.5.0
+- Cidade, clientes, filas, estoque, caixa e reputação.
+- Chapa com posições independentes, temperatura e ação de virar.
+- Fritadeira, panela, bebidas, preparo de receitas e ajudante.
+- Painéis móveis, redimensionáveis e recolhíveis.
+- Laboratório de cozinha para treinamento.
+
+## Como executar
+Baixe o repositório e abra [index.html](index.html) no navegador. Também pode servir a pasta pelo XAMPP. O [laboratório de cozinha](labs/kitchen.html) funciona separadamente.
+
+## Controles
+WASD ou setas para movimentação; mouse para operar a cozinha; espaço para entregar pedidos. Use o menu superior para abrir os painéis. A velocidade dos clientes é configurável.
+
+## Documentação
+- [Roadmap](docs/roadmap.md)
+- [Licença MIT](LICENSE)
+
+## Créditos
+Walney Moreira Klein — walneyk@hotmail.com
+
+Os tempos, temperaturas e preços são parâmetros fictícios de jogo, não recomendações culinárias ou financeiras. Projeto em desenvolvimento; persistência e partidas longas ainda requerem validação.
