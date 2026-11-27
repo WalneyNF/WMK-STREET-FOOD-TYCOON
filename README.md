@@ -4,7 +4,7 @@
 
 Simulador gastronômico e empresarial em HTML, CSS e JavaScript, com gráficos Canvas 2D procedurais e sem dependências externas.
 
-## Versão 0.7.0
+## Versão 0.8.0
 - Cidade, clientes, filas, estoque, caixa e reputação.
 - Chapa com posições independentes, temperatura e ação de virar.
 - Fritadeira, panela, bebidas, preparo de receitas e ajudante.
@@ -34,3 +34,6 @@ No painel Estoque, selecione fornecedor, ingrediente e quantidade. Compras são 
 
 ## Carreira v0.7.0
 Abra o painel Negócio. Contrate ajudantes, cozinheiros, atendentes e estoquistas; gerencie salários diários, automação, ampliações e mesas. Evolua de carrinho para trailer, food truck, lanchonete e restaurante. Cada mesa tem dois lugares. A produção ainda utiliza uma bancada compartilhada. A evolução substitui o estabelecimento anterior; múltiplas filiais e edição livre de mesas são futuras. Testes de lógica e sintaxe executados, validação visual pendente.
+
+## Central de pedidos e delivery v0.8.0
+Abra Pedidos no menu de painéis. A cozinha usa uma fila FIFO compartilhada por balcão, mesa e delivery. A partir do trailer, contrate um motoboy com moto por W$ 180, salário diário W$ 22, taxa de entrega W$ 5 e custo W$ 2. A moto segue pontos de rota fixos e retorna à base. A venda entra no caixa na conclusão. O histórico mantém até 100 registros; entregas pendentes são salvas e reiniciam o trajeto ao carregar. Para salvar, feche o atendimento e esvazie a cozinha. Limitações: uma bancada e um motoboy, sem navegação A*, sem garçons ou despacho manual; testes de lógica e sintaxe executados, validação visual pendente.
