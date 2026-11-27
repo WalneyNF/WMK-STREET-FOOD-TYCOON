@@ -4,7 +4,7 @@
 
 Simulador gastronômico e empresarial em HTML, CSS e JavaScript, com gráficos Canvas 2D procedurais e sem dependências externas.
 
-## Versão 0.8.0
+## Versão 0.9.0
 - Cidade, clientes, filas, estoque, caixa e reputação.
 - Chapa com posições independentes, temperatura e ação de virar.
 - Fritadeira, panela, bebidas, preparo de receitas e ajudante.
@@ -37,3 +37,6 @@ Abra o painel Negócio. Contrate ajudantes, cozinheiros, atendentes e estoquista
 
 ## Central de pedidos e delivery v0.8.0
 Abra Pedidos no menu de painéis. A cozinha usa uma fila FIFO compartilhada por balcão, mesa e delivery. A partir do trailer, contrate um motoboy com moto por W$ 180, salário diário W$ 22, taxa de entrega W$ 5 e custo W$ 2. A moto segue pontos de rota fixos e retorna à base. A venda entra no caixa na conclusão. O histórico mantém até 100 registros; entregas pendentes são salvas e reiniciam o trajeto ao carregar. Para salvar, feche o atendimento e esvazie a cozinha. Limitações: uma bancada e um motoboy, sem navegação A*, sem garçons ou despacho manual; testes de lógica e sintaxe executados, validação visual pendente.
+
+## v0.9.0 — Frota e produção
+Até cinco motos conforme tier e expansão; três modelos, despacho paralelo FIFO, custo de viagem e receita delivery, controle de folha atrasada. [Food Production Lab](labs/food-production.html): quatro estações independentes, compra de matéria-prima, produção em lotes, coleta e exportação JSON. Laboratório ainda não integrado ao estoque do jogo. Teste unitário de três entregas com duas motos e sintaxe executado; testes visuais pendentes.
