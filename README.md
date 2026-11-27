@@ -4,7 +4,7 @@
 
 Simulador gastronômico e empresarial em HTML, CSS e JavaScript, com gráficos Canvas 2D procedurais e sem dependências externas.
 
-## Versão 0.9.0
+## Versão 0.10.0
 - Cidade, clientes, filas, estoque, caixa e reputação.
 - Chapa com posições independentes, temperatura e ação de virar.
 - Fritadeira, panela, bebidas, preparo de receitas e ajudante.
@@ -40,3 +40,6 @@ Abra Pedidos no menu de painéis. A cozinha usa uma fila FIFO compartilhada por 
 
 ## v0.9.0 — Frota e produção
 Até cinco motos conforme tier e expansão; três modelos, despacho paralelo FIFO, custo de viagem e receita delivery, controle de folha atrasada. [Food Production Lab](labs/food-production.html): quatro estações independentes, compra de matéria-prima, produção em lotes, coleta e exportação JSON. Laboratório ainda não integrado ao estoque do jogo. Teste unitário de três entregas com duas motos e sintaxe executado; testes visuais pendentes.
+
+## v0.10.0 — Gestão do expediente e computador
+Abra Financeiro para planejar compras, abrir o expediente, encerrar recebimento, concluir pedidos e fechar caixa. CMV + perdas = estoque inicial + compras − estoque final (custo médio ponderado). O resultado operacional exclui investimentos; a conciliação separa fluxo de caixa, folha paga e atrasada. Motoboys: W$ 22/dia + W$ 3 por entrega, além do custo de viagem. Computador: abas Pedidos, Fornecedores (compras pré-pagas com prazo simulado), Motoboys (despacho manual ou automático FIFO) e Financeiro. Celular simulado permite enviar pedidos ao computador; TV mostra a última senha chamada. Não usa dispositivos externos ou rede real. Para fechar o caixa, conclua entregas, retorno dos motoboys e pedidos de fornecedores; ingredientes já preparados e não usados são considerados perdas ao fechar. Salve na preparação ou após o fechamento, sem compras ou entregas pendentes. Testes isolados de lógica, sintaxe e conciliação executados; teste visual e persistência pendentes. Sem impostos, depreciação, aluguel ou contabilidade fiscal real.
