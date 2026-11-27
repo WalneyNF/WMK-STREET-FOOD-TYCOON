@@ -25,3 +25,6 @@ WASD ou setas para movimentação; mouse para operar a cozinha; espaço para ent
 Walney Moreira Klein — walneyk@hotmail.com
 
 Os tempos, temperaturas e preços são parâmetros fictícios de jogo, não recomendações culinárias ou financeiras. Projeto em desenvolvimento; persistência e partidas longas ainda requerem validação.
+
+## Laboratórios experimentais
+- [Kitchen Studio](labs/kitchen-studio.html): instalação, movimentação e rotação de equipamentos, colisões, orçamento e importação/exportação JSON. Ainda independente da economia do jogo.
