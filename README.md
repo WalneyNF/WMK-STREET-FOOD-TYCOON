@@ -4,7 +4,7 @@
 
 Simulador gastronômico e empresarial em HTML, CSS e JavaScript, com gráficos Canvas 2D procedurais e sem dependências externas.
 
-## Versão 0.6.0
+## Versão 0.7.0
 - Cidade, clientes, filas, estoque, caixa e reputação.
 - Chapa com posições independentes, temperatura e ação de virar.
 - Fritadeira, panela, bebidas, preparo de receitas e ajudante.
@@ -31,3 +31,6 @@ Os tempos, temperaturas e preços são parâmetros fictícios de jogo, não reco
 
 ## Mercado v0.6.0
 No painel Estoque, selecione fornecedor, ingrediente e quantidade. Compras são registradas no caixa e no histórico; a reposição completa usa o preço do Atacado WMK. A Distribuidora Prime exige dez unidades por compra. Valores fictícios. Testes unitários da compra e sintaxe executados; teste visual e persistência pendentes.
+
+## Carreira v0.7.0
+Abra o painel Negócio. Contrate ajudantes, cozinheiros, atendentes e estoquistas; gerencie salários diários, automação, ampliações e mesas. Evolua de carrinho para trailer, food truck, lanchonete e restaurante. Cada mesa tem dois lugares. A produção ainda utiliza uma bancada compartilhada. A evolução substitui o estabelecimento anterior; múltiplas filiais e edição livre de mesas são futuras. Testes de lógica e sintaxe executados, validação visual pendente.
