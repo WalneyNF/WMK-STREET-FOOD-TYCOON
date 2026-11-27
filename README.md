@@ -4,7 +4,7 @@
 
 Simulador gastronômico e empresarial em HTML, CSS e JavaScript, com gráficos Canvas 2D procedurais e sem dependências externas.
 
-## Versão 0.10.0
+## Versão 0.11.0
 - Cidade, clientes, filas, estoque, caixa e reputação.
 - Chapa com posições independentes, temperatura e ação de virar.
 - Fritadeira, panela, bebidas, preparo de receitas e ajudante.
@@ -43,3 +43,10 @@ Até cinco motos conforme tier e expansão; três modelos, despacho paralelo FIF
 
 ## v0.10.0 — Gestão do expediente e computador
 Abra Financeiro para planejar compras, abrir o expediente, encerrar recebimento, concluir pedidos e fechar caixa. CMV + perdas = estoque inicial + compras − estoque final (custo médio ponderado). O resultado operacional exclui investimentos; a conciliação separa fluxo de caixa, folha paga e atrasada. Motoboys: W$ 22/dia + W$ 3 por entrega, além do custo de viagem. Computador: abas Pedidos, Fornecedores (compras pré-pagas com prazo simulado), Motoboys (despacho manual ou automático FIFO) e Financeiro. Celular simulado permite enviar pedidos ao computador; TV mostra a última senha chamada. Não usa dispositivos externos ou rede real. Para fechar o caixa, conclua entregas, retorno dos motoboys e pedidos de fornecedores; ingredientes já preparados e não usados são considerados perdas ao fechar. Salve na preparação ou após o fechamento, sem compras ou entregas pendentes. Testes isolados de lógica, sintaxe e conciliação executados; teste visual e persistência pendentes. Sem impostos, depreciação, aluguel ou contabilidade fiscal real.
+
+## Manuais e v0.11.0
+- [Pesquisa de jogos](manuais/pesquisa.html)
+- [Roadmap](manuais/roadmap.html)
+- [Caderno de estudos](manuais/estudos.html)
+
+Ciclo visual de luz, abertura às 08h/11h/16h/18h, ritmo configurável, fechamento às 23h, vendas do expediente por canal e cupons, veículos fornecedores com percurso visual e desembarque. Testes isolados do fator de iluminação e posições de chegada, além da sintaxe; validação visual e partida longa pendentes. Rotas fixas e iluminação 2D simplificada. Os links HTML são código no GitHub; abra localmente após baixar o repositório.
